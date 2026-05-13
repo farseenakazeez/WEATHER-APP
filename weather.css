@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    margin:auto;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #0f2027,
+        #203a43,
+        #2c5364
+    );
+    overflow: hidden;
+}
+
+.card{
+    width: 320px;
+
+    background: rgba(255,255,255,0.12);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius: 25px;
+
+    padding:22px;
+
+    text-align: center;
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.35);
+
+    color: white;
+    margin:auto;
+}
+
+.search{
+    gap:10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search input{
+    border: none;
+    outline: none;
+
+    background: rgba(255,255,255,0.2);
+
+    color: white;
+
+    padding: 0px 16px;
+
+    height: 42px;
+
+    border-radius: 25px;
+
+    flex: 1;
+
+    margin-right: 16px;
+
+    font-size: 15px;
+}
+
+.search input::placeholder{
+    color: rgba(255,255,255,0.7);
+}
+
+.search button{
+    border: none;
+    outline: none;
+
+    background: rgba(255,255,255,0.18);
+
+    width: 30px;
+    height: 30px;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.search button:hover{
+    transform: scale(1.08);
+    background: rgba(255,255,255,0.28);
+}
+
+.search button img{
+    width: 14px;
+    text-align: center;
+}
+
+.weather-icon{
+    width: 80px;
+    text-align: center;
+    
+}
+
+.weather h1{
+    font-size: 42px;
+    font-weight: 600;
+}
+
+.weather h2{
+    font-size: 24px;
+    font-weight: 300;
+    margin-top: -5px;
+}
+
+.details{
+    display: flex;
+    
+    justify-content: space-between;
+
+    margin-top: 25px;
+}
+
+.col{
+    display: flex;
+    align-items: center;
+    gap:8px;
+}
+
+.col img{
+    width: 28px;
+    
+}
+
+.humidity,
+.wind{
+    font-size: 16px;
+    
+}
+
+.weather{
+    display: none;
+}
+
+.error{
+    text-align: left;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #ffb3b3;
+    display: none;
+}
